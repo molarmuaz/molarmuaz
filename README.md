@@ -53,4 +53,4 @@ Computer Science graduate from FAST NUCES, working in Agentic AI at S&P Global. 
 
 ### find
 
-[in/linkedin.com/in/mmuazahmed](https://linkedin.com/in/linkedin.com/in/mmuazahmed)
+[Linkedin](https://linkedin.com/in/linkedin.com/in/mmuazahmed)
